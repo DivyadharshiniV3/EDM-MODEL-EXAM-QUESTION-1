@@ -37,6 +37,7 @@ To sketch the given drawing with dimensions using Fusion 360 tool.
 
 <img width="395" height="450" alt="5" src="https://github.com/user-attachments/assets/9e8e724b-ef0c-4a40-a167-fce15b080eae" />
 
+
 <img width="380" height="416" alt="6" src="https://github.com/user-attachments/assets/da9947b7-820e-426a-b4c3-6b1587ef85af" />
 
 ## SKETCHES
